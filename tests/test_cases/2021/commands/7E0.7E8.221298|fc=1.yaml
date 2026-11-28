@@ -4,8 +4,8 @@ test_cases:
     JETTA_CAT_T_BANK_1: 328.1
   response: '7E8056212982594'
 - expected_values:
-    JETTA_CAT_T_BANK_1: 656.225
-  response: 7E8056212983A16
+    JETTA_CAT_T_BANK_1: 542.975
+  response: '7E8056212983302'
 - expected_values:
     JETTA_CAT_T_BANK_1: 670.7875
   response: 7E8056212983AFF

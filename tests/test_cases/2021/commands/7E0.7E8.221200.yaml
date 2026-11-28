@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.221200
 test_cases:
 - expected_values:
-    JETTA_EA888B_BOOST_P_CTRL_1: 53.39
-  response: '7E8056212001330'
+    JETTA_EA888B_BOOST_P_CTRL_1: 36.53
+  response: 7E8056212000D16
 - expected_values:
-    JETTA_EA888B_BOOST_P_CTRL_1: 81.49
-  response: 7E8056212001DFC
+    JETTA_EA888B_BOOST_P_CTRL_1: 101.16
+  response: 7E80562120024FD
 - expected_values:
     JETTA_EA888B_BOOST_P_CTRL_1: 103.97
   response: '7E8056212002500'

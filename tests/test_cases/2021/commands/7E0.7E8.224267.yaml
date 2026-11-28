@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     JETTA_DIRECT_INJECTIONS: 255497581
   response: 7E8076242670F3A956D
+- expected_values:
+    JETTA_DIRECT_INJECTIONS: 255582423
+  response: 7E8076242670F3BE0D7
+- expected_values:
+    JETTA_DIRECT_INJECTIONS: 255616877
+  response: 7E8076242670F3C676D

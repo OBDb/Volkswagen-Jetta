@@ -4,5 +4,11 @@ test_cases:
     JETTA_ECT_RADIATOR_OUTLET_ACT: 9.9
   response: 7E80562202B0063
 - expected_values:
-    JETTA_ECT_RADIATOR_OUTLET_ACT: 17.6
-  response: 7E80562202B00B0
+    JETTA_ECT_RADIATOR_OUTLET_ACT: 21.6
+  response: 7E80562202B00D8
+- expected_values:
+    JETTA_ECT_RADIATOR_OUTLET_ACT: 26.4
+  response: 7E80562202B0108
+- expected_values:
+    JETTA_ECT_RADIATOR_OUTLET_ACT: 52.9
+  response: 7E80562202B0211

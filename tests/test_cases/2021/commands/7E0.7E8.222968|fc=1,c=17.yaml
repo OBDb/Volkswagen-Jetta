@@ -1,5 +1,17 @@
 command_id: 7E0.7E8.222968|fc=1,c=17
 test_cases:
 - expected_values:
+    JETTA_MISFIRES_C4: 0
+  response: '7E8056229680000'
+- expected_values:
     JETTA_MISFIRES_C4: 1
   response: '7E8056229680001'
+- expected_values:
+    JETTA_MISFIRES_C4: 2
+  response: '7E8056229680002'
+- expected_values:
+    JETTA_MISFIRES_C4: 3
+  response: '7E8056229680003'
+- expected_values:
+    JETTA_MISFIRES_C4: 4
+  response: '7E8056229680004'

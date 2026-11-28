@@ -4,8 +4,8 @@ test_cases:
     JETTA_KNOCK_SENSORS_AVG_V_1_2: 0
   response: 7E805624E700000
 - expected_values:
-    JETTA_KNOCK_SENSORS_AVG_V_1_2: 0.762
-  response: 7E805624E7002FA
+    JETTA_KNOCK_SENSORS_AVG_V_1_2: 0.508
+  response: 7E805624E7001FC
 - expected_values:
     JETTA_KNOCK_SENSORS_AVG_V_1_2: 0.938
   response: 7E805624E7003AA

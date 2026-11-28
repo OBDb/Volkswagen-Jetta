@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.2211D5
 test_cases:
 - expected_values:
+    JETTA_HIGH_FUEL_P: 2.024
+  response: 7E8056211D50FD0
+- expected_values:
     JETTA_HIGH_FUEL_P: 2.048
   response: 7E8056211D51000
 - expected_values:
-    JETTA_HIGH_FUEL_P: 2.552
-  response: 7E8056211D513F0
+    JETTA_HIGH_FUEL_P: 2.168
+  response: 7E8056211D510F0
 - expected_values:
-    JETTA_HIGH_FUEL_P: 5.24
-  response: 7E8056211D528F0
+    JETTA_HIGH_FUEL_P: 6.584
+  response: 7E8056211D53370

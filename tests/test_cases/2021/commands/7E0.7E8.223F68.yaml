@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     JETTA_SECONDARY_AIR_INJ_1: 1.002
   response: 7E805623F6803EA
+- expected_values:
+    JETTA_SECONDARY_AIR_INJ_1: 1.005
+  response: 7E805623F6803ED
+- expected_values:
+    JETTA_SECONDARY_AIR_INJ_1: 1.006
+  response: 7E805623F6803EE
+- expected_values:
+    JETTA_SECONDARY_AIR_INJ_1: 1.007
+  response: 7E805623F6803EF
+- expected_values:
+    JETTA_SECONDARY_AIR_INJ_1: 1.009
+  response: 7E805623F6803F1

@@ -4,8 +4,8 @@ test_cases:
     JETTA_CRANK_SPD_RPM: 0
   response: 7E80562206E0000
 - expected_values:
-    JETTA_CRANK_SPD_RPM: 1274
-  response: 7E80562206E04FA
+    JETTA_CRANK_SPD_RPM: 1791
+  response: 7E80562206E06FF
 - expected_values:
-    JETTA_CRANK_SPD_RPM: 3253
-  response: 7E80562206E0CB5
+    JETTA_CRANK_SPD_RPM: 3169
+  response: 7E80562206E0C61

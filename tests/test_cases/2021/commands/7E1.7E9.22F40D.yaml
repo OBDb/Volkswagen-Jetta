@@ -7,5 +7,5 @@ test_cases:
     JETTA_VSS_7E1: 116
   response: 7E90562F40D7431
 - expected_values:
-    JETTA_VSS_7E1: 234
-  response: 7E90562F40DEA06
+    JETTA_VSS_7E1: 254
+  response: 7E90562F40DFE01

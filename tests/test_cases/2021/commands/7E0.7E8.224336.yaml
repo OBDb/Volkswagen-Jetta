@@ -1,8 +1,14 @@
 command_id: 7E0.7E8.224336
 test_cases:
 - expected_values:
+    JETTA_HEATER_SUPPORT_PMP_SPEC: 10
+  response: 7E80562433603E8
+- expected_values:
     JETTA_HEATER_SUPPORT_PMP_SPEC: 43.8
   response: 7E805624336111C
+- expected_values:
+    JETTA_HEATER_SUPPORT_PMP_SPEC: 48
+  response: 7E80562433612C0
 - expected_values:
     JETTA_HEATER_SUPPORT_PMP_SPEC: 54.6
   response: '7E8056243361554'

@@ -2,13 +2,13 @@ command_id: 7E0.7E8.2210F5
 test_cases:
 - expected_values:
     JETTA_MIS_4: 0
-  response: 7E8076210F50000E726
+  response: 7E8076210F500000B0C
 - expected_values:
     JETTA_MIS_4: 0
-  response: 7E8076210F50000EC0A
+  response: 7E8076210F500000CF6
 - expected_values:
     JETTA_MIS_4: 0
-  response: 7E8076210F50000F2C0
+  response: 7E8076210F500001902
 - expected_values:
     JETTA_MIS_4: 0
   response: 7E8076210F50000F63D

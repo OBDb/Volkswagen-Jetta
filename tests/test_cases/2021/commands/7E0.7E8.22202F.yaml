@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.22202F
 test_cases:
 - expected_values:
-    JETTA_EOT_7E0: 32
-  response: 7E80562202F0BEB
+    JETTA_EOT_7E0: 30
+  response: 7E80562202F0BD7
 - expected_values:
     JETTA_EOT_7E0: 34
   response: 7E80562202F0BFF
 - expected_values:
-    JETTA_EOT_7E0: 61
-  response: 7E80562202F0D0D
+    JETTA_EOT_7E0: 60
+  response: 7E80562202F0D03
 - expected_values:
-    JETTA_EOT_7E0: 87
-  response: 7E80562202F0E11
+    JETTA_EOT_7E0: 86
+  response: 7E80562202F0E07
