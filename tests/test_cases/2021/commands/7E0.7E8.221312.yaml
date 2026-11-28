@@ -7,8 +7,8 @@ test_cases:
     JETTA_FUEL_MASS_REQ_P_CTL: 5.48925
   response: '7E8056213120103'
 - expected_values:
-    JETTA_FUEL_MASS_REQ_P_CTL: -2.54328
-  response: 7E805621312FF88
+    JETTA_FUEL_MASS_REQ_P_CTL: -4.15402
+  response: 7E805621312FF3C
 - expected_values:
     JETTA_FUEL_MASS_REQ_P_CTL: -0.04239
   response: 7E805621312FFFE

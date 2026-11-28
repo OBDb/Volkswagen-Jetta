@@ -7,14 +7,5 @@ test_cases:
     JETTA_SEG_AD_MMV_ER_1: 0.1967
   response: 7E80562112D0339
 - expected_values:
-    JETTA_SEG_AD_MMV_ER_1: 0.20146
-  response: 7E80562112D034D
-- expected_values:
-    JETTA_SEG_AD_MMV_ER_1: 0.21172
-  response: 7E80562112D0378
-- expected_values:
-    JETTA_SEG_AD_MMV_ER_1: 0.21267
-  response: 7E80562112D037C
-- expected_values:
-    JETTA_SEG_AD_MMV_ER_1: 0.21386
-  response: 7E80562112D0381
+    JETTA_SEG_AD_MMV_ER_1: 0.23604
+  response: 7E80562112D03DE

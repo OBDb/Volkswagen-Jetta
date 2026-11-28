@@ -4,8 +4,8 @@ test_cases:
     JETTA_CAM_ADJ_INT_ACT: 0
   response: 7E80562201E0000
 - expected_values:
-    JETTA_CAM_ADJ_INT_ACT: 48.9
-  response: 7E80562201E01E9
+    JETTA_CAM_ADJ_INT_ACT: 24.4
+  response: 7E80562201E00F4
 - expected_values:
     JETTA_CAM_ADJ_INT_ACT: 53.5
   response: 7E80562201E0217

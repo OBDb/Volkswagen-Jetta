@@ -4,8 +4,8 @@ test_cases:
     JETTA_FUEL_METERING_VLV: 0
   response: 7E80562209A0000
 - expected_values:
-    JETTA_FUEL_METERING_VLV: 43.43
-  response: 7E80562209A10F7
+    JETTA_FUEL_METERING_VLV: 28.14
+  response: 7E80562209A0AFE
 - expected_values:
     JETTA_FUEL_METERING_VLV: 82.52
   response: 7E80562209A203C

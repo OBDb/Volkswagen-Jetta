@@ -10,5 +10,5 @@ test_cases:
     JETTA_EXH_GAS_T_BEFORE: 563.4
   response: 7E80562296F1602
 - expected_values:
-    JETTA_EXH_GAS_T_BEFORE: 643.3
-  response: 7E80562296F1921
+    JETTA_EXH_GAS_T_BEFORE: 755.7
+  response: 7E80562296F1D85

@@ -4,8 +4,11 @@ test_cases:
     JETTA_ENG_TQ_7E0: 2.1
   response: 7E80562437C0015
 - expected_values:
-    JETTA_ENG_TQ_7E0: 75.5
-  response: 7E80562437C02F3
+    JETTA_ENG_TQ_7E0: 24.8
+  response: 7E80562437C00F8
 - expected_values:
-    JETTA_ENG_TQ_7E0: -20.8
-  response: 7E80562437CFF30
+    JETTA_ENG_TQ_7E0: 102.7
+  response: 7E80562437C0403
+- expected_values:
+    JETTA_ENG_TQ_7E0: -22.9
+  response: 7E80562437CFF1B

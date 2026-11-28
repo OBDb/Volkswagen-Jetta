@@ -7,5 +7,8 @@ test_cases:
     JETTA_CURRENT_N371_P_CTRL_6: 1946
   response: 7E9056210294C04
 - expected_values:
+    JETTA_CURRENT_N371_P_CTRL_6: 4659.5
+  response: 7E905621029B603
+- expected_values:
     JETTA_CURRENT_N371_P_CTRL_6: 6349
   response: 7E905621029F802

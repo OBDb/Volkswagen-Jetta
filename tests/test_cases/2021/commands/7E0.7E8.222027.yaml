@@ -10,5 +10,5 @@ test_cases:
     JETTA_FUEL_HIGH_P_ACT: 154.2
   response: '7E8056220270606'
 - expected_values:
-    JETTA_FUEL_HIGH_P_ACT: 180
-  response: '7E8056220270708'
+    JETTA_FUEL_HIGH_P_ACT: 212.2
+  response: 7E805622027084A

@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     JETTA_TCO_1_ST: 25
   response: 7E8046211D041
+- expected_values:
+    JETTA_TCO_1_ST: 30
+  response: 7E8046211D046
+- expected_values:
+    JETTA_TCO_1_ST: 93
+  response: 7E8046211D085

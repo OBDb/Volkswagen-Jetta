@@ -4,5 +4,5 @@ test_cases:
     JETTA_AVG_INJ_TIME_7E0: 0
   response: '7E80462200300'
 - expected_values:
-    JETTA_AVG_INJ_TIME_7E0: 2.2
-  response: '7E80462200316'
+    JETTA_AVG_INJ_TIME_7E0: 3.7
+  response: '7E80462200325'

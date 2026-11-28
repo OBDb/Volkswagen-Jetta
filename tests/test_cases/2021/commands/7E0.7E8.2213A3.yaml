@@ -4,8 +4,8 @@ test_cases:
     JETTA_TI_MES4_PLS_1_3: 0
   response: 7E8056213A30000
 - expected_values:
-    JETTA_TI_MES4_PLS_1_3: 0.98
-  response: 7E8056213A300F5
+    JETTA_TI_MES4_PLS_1_3: 1.016
+  response: 7E8056213A300FE
 - expected_values:
-    JETTA_TI_MES4_PLS_1_3: 1.048
-  response: 7E8056213A30106
+    JETTA_TI_MES4_PLS_1_3: 4.856
+  response: 7E8056213A304BE

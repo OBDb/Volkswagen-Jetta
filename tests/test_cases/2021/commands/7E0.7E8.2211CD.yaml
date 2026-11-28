@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211CD
 test_cases:
 - expected_values:
-    JETTA_TCO_1_SYS: 63
-  response: 7E8046211CD67
+    JETTA_TCO_1_SYS: 50
+  response: 7E8046211CD5A
 - expected_values:
-    JETTA_TCO_1_SYS: 97
-  response: 7E8046211CD89
+    JETTA_TCO_1_SYS: 98
+  response: 7E8046211CD8A

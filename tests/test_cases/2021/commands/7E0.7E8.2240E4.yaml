@@ -10,5 +10,5 @@ test_cases:
     JETTA_T_SENS_ENG_T_V: 1.787
   response: 7E8056240E406FB
 - expected_values:
-    JETTA_T_SENS_ENG_T_V: 1.865
-  response: 7E8056240E40749
+    JETTA_T_SENS_ENG_T_V: 2.242
+  response: 7E8056240E408C2

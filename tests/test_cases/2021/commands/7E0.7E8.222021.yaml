@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.222021
 test_cases:
 - expected_values:
+    JETTA_CAM_ADPT_INT_BANK_1_PHASE: 0
+  response: '7E8056220210000'
+- expected_values:
     JETTA_CAM_ADPT_INT_BANK_1_PHASE: 0.3
   response: '7E8056220210003'

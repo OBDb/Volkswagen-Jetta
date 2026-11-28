@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.2239A9
 test_cases:
 - expected_values:
+    JETTA_OXYGEN_CTRL_ADPT: 2.93
+  response: 7E8056239A90125
+- expected_values:
+    JETTA_OXYGEN_CTRL_ADPT: 2.97
+  response: 7E8056239A90129
+- expected_values:
     JETTA_OXYGEN_CTRL_ADPT: 3.42
   response: 7E8056239A90156

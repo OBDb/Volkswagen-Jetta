@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.2240E2
 test_cases:
 - expected_values:
+    JETTA_T_SENS_ENG_T_TGT: 90
+  response: 7E8056240E20384
+- expected_values:
+    JETTA_T_SENS_ENG_T_TGT: 91.5
+  response: 7E8056240E20393
+- expected_values:
     JETTA_T_SENS_ENG_T_TGT: 92.3
   response: 7E8056240E2039B
 - expected_values:

@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.22437F
 test_cases:
 - expected_values:
+    JETTA_LOST_TQ_ADPT_AC: 0.6
+  response: 7E80562437F0006
+- expected_values:
     JETTA_LOST_TQ_ADPT_AC: 3.3
   response: 7E80562437F0021
+- expected_values:
+    JETTA_LOST_TQ_ADPT_AC: 3.4
+  response: 7E80562437F0022

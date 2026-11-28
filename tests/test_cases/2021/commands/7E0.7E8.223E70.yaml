@@ -10,5 +10,5 @@ test_cases:
     JETTA_INT_MANIFOLD_P_RAW: 0.516
   response: 7E805623E700204
 - expected_values:
-    JETTA_INT_MANIFOLD_P_RAW: 1.415
-  response: 7E805623E700587
+    JETTA_INT_MANIFOLD_P_RAW: 1.605
+  response: 7E805623E700645

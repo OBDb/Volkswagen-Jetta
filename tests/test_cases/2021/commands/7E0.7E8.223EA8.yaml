@@ -4,5 +4,8 @@ test_cases:
     JETTA_CHG_P_CTRL_VLV_SENS_V: 2.0679
   response: 7E805623EA834F0
 - expected_values:
+    JETTA_CHG_P_CTRL_VLV_SENS_V: 3.94537
+  response: 7E805623EA86500
+- expected_values:
     JETTA_CHG_P_CTRL_VLV_SENS_V: 3.98443
   response: 7E805623EA86600

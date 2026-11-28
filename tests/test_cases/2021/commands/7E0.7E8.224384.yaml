@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.224384
 test_cases:
 - expected_values:
+    JETTA_HIGH_P_REGULATION: -8.18
+  response: 7E805624384FCCE
+- expected_values:
+    JETTA_HIGH_P_REGULATION: -7.02
+  response: 7E805624384FD42
+- expected_values:
     JETTA_HIGH_P_REGULATION: -6.46
   response: 7E805624384FD7A

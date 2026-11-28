@@ -10,5 +10,5 @@ test_cases:
     JETTA_NL_PRE_3: 0.27397
   response: 7E8056213F90E07
 - expected_values:
-    JETTA_NL_PRE_3: 0.53467
-  response: 7E8056213F91B60
+    JETTA_NL_PRE_3: 0.60494
+  response: 7E8056213F91EF9

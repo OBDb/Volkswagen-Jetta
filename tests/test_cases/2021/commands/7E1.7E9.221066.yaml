@@ -1,5 +1,14 @@
 command_id: 7E1.7E9.221066
 test_cases:
 - expected_values:
+    JETTA_ANALYSIS_CLU_1_T_1: 916.8
+  response: 7E90762106610B3C001
+- expected_values:
+    JETTA_ANALYSIS_CLU_1_T_1: 917.4
+  response: 7E9076210662EB3C001
+- expected_values:
+    JETTA_ANALYSIS_CLU_1_T_1: 912.98
+  response: 7E90762106651B2C001
+- expected_values:
     JETTA_ANALYSIS_CLU_1_T_1: 904.6
   response: 7E907621066AEB0C001
