@@ -7,8 +7,8 @@ test_cases:
     JETTA_KNOCK_SENS_CYL_1: 0.511
   response: 7E80562396001FF
 - expected_values:
-    JETTA_KNOCK_SENS_CYL_1: 0.52
-  response: '7E8056239600208'
+    JETTA_KNOCK_SENS_CYL_1: 0.515
+  response: '7E8056239600203'
 - expected_values:
     JETTA_KNOCK_SENS_CYL_1: 1.375
   response: 7E805623960055F

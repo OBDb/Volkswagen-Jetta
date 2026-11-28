@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     JETTA_BRAKE_BOOSTER_P: 480.26729
   response: 7E8056211CF3007
+- expected_values:
+    JETTA_BRAKE_BOOSTER_P: 497.92331
+  response: 7E8056211CF31CB

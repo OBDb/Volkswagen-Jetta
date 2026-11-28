@@ -7,5 +7,8 @@ test_cases:
     JETTA_ECT_ENG_START: 30
   response: 7E805622935012C
 - expected_values:
+    JETTA_ECT_ENG_START: 87
+  response: '7E8056229350366'
+- expected_values:
     JETTA_ECT_ENG_START: 93
   response: 7E80562293503A2

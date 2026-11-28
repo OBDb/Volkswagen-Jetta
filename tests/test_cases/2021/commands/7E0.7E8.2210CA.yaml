@@ -7,6 +7,9 @@ test_cases:
     JETTA_ACCEL_7E0: 19.025
   response: 7E8056210CA4A51
 - expected_values:
+    JETTA_ACCEL_7E0: 19.3
+  response: 7E8056210CA4B64
+- expected_values:
     JETTA_ACCEL_7E0: 19.425
   response: 7E8056210CA4BE1
 - expected_values:

@@ -4,6 +4,9 @@ test_cases:
     JETTA_CLT_FAN_1_ACTIVATION: 10.16
   response: 7E80562205503F8
 - expected_values:
+    JETTA_CLT_FAN_1_ACTIVATION: 14.84
+  response: 7E80562205505CC
+- expected_values:
     JETTA_CLT_FAN_1_ACTIVATION: 15.63
   response: 7E805622055061B
 - expected_values:

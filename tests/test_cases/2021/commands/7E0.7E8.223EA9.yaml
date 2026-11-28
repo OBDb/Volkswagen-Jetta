@@ -19,6 +19,9 @@ test_cases:
     JETTA_CHG_P_CTRL_VLV: -21.74
   response: 7E805623EA9F782
 - expected_values:
+    JETTA_CHG_P_CTRL_VLV: -18
+  response: 7E805623EA9F8F8
+- expected_values:
     JETTA_CHG_P_CTRL_VLV: -14.8
   response: 7E805623EA9FA38
 - expected_values:

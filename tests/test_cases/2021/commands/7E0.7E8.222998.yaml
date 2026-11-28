@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     JETTA_MANUAL_ENG_STARTS: 11043
   response: 7E8056229982B23
+- expected_values:
+    JETTA_MANUAL_ENG_STARTS: 11044
+  response: 7E8056229982B24
