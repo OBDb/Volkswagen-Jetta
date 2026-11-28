@@ -4,11 +4,11 @@ test_cases:
     JETTA_IGN_ANG_CURRENT_CYL_ACT: 0.75
   response: 7E805622004004B
 - expected_values:
+    JETTA_IGN_ANG_CURRENT_CYL_ACT: 5.25
+  response: 7E805622004020D
+- expected_values:
     JETTA_IGN_ANG_CURRENT_CYL_ACT: 12.75
   response: 7E80562200404FB
-- expected_values:
-    JETTA_IGN_ANG_CURRENT_CYL_ACT: 20.62
-  response: 7E805622004080E
 - expected_values:
     JETTA_IGN_ANG_CURRENT_CYL_ACT: -2.25
   response: 7E805622004FF1F

@@ -22,5 +22,8 @@ test_cases:
     JETTA_OUTSIDE_T: 14.5
   response: 77E0462220C81
 - expected_values:
+    JETTA_OUTSIDE_T: 15.5
+  response: 77E0462220C83
+- expected_values:
     JETTA_OUTSIDE_T: 16.5
   response: 77E0462220C85

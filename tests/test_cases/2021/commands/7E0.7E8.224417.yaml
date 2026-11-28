@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224417
 test_cases:
 - expected_values:
-    JETTA_THERMOSTAT_CMD: 76.29375
-  response: 7E805624417186A
+    JETTA_THERMOSTAT_CMD: 57.06772
+  response: '7E8056244171243'
 - expected_values:
     JETTA_THERMOSTAT_CMD: 78.1248
   response: '7E8056244171900'

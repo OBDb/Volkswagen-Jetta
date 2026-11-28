@@ -4,8 +4,8 @@ test_cases:
     JETTA_INJ_SPD_INJ_2: 84
   response: 7E8056210A60150
 - expected_values:
-    JETTA_INJ_SPD_INJ_2: 114.25
-  response: 7E8056210A601C9
+    JETTA_INJ_SPD_INJ_2: 125.5
+  response: 7E8056210A601F6
 - expected_values:
     JETTA_INJ_SPD_INJ_2: 128.75
   response: 7E8056210A60203

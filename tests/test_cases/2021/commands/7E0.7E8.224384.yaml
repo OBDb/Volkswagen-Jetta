@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     JETTA_HIGH_P_REGULATION: -6.46
   response: 7E805624384FD7A
+- expected_values:
+    JETTA_HIGH_P_REGULATION: -3.71
+  response: 7E805624384FE8D

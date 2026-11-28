@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221185
 test_cases:
 - expected_values:
+    JETTA_PSN_EDGE_REL_AD_CAM_2: -3.1875
+  response: 7E805621185FFCD
+- expected_values:
     JETTA_PSN_EDGE_REL_AD_CAM_2: -3.0625
   response: 7E805621185FFCF
 - expected_values:
