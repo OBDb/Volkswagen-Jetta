@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    JETTA_NUM_INJECTIONS: 0
+  response: 7E80562430E0000
+- expected_values:
+    JETTA_NUM_INJECTIONS: 19703
+  response: 7E80562430E4CF7
+- expected_values:
+    JETTA_NUM_INJECTIONS: 31080
+  response: 7E80562430E7968

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22174A
+test_cases:
+- expected_values:
+    JETTA_EXH_CAM_ADPT_BIAS: 0.83497
+  response: 7E80562174A0026
+- expected_values:
+    JETTA_EXH_CAM_ADPT_BIAS: 1.53811
+  response: 7E80562174A0046

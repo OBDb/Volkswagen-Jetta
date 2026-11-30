@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221224
+test_cases:
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -3.4
+  response: 7E805621224FFDE
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -3.3
+  response: 7E805621224FFDF
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -3.2
+  response: 7E805621224FFE0
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -3.1
+  response: 7E805621224FFE1
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -3
+  response: 7E805621224FFE2
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -2.7
+  response: 7E805621224FFE5
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -2.6
+  response: 7E805621224FFE6
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -2.5
+  response: 7E805621224FFE7
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_GEAR: -2.4
+  response: 7E805621224FFE8

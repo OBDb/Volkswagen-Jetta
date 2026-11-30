@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2215AA
+test_cases:
+- expected_values:
+    JETTA_PQ35_SELECTED_GEAR: 1
+  response: 7E8056215AA01A5
+- expected_values:
+    JETTA_PQ35_SELECTED_GEAR: 1
+  response: 7E8056215AA01FC
+- expected_values:
+    JETTA_PQ35_SELECTED_GEAR: 2
+  response: 7E8056215AA0201
+- expected_values:
+    JETTA_PQ35_SELECTED_GEAR: 13
+  response: 7E8056215AA0D43

@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.223803
+test_cases:
+- expected_values:
+    JETTA_MQB_TCM_BRAKE_P: 256
+  response: '7E9056238030064'
+- expected_values:
+    JETTA_MQB_TCM_BRAKE_P: -30.72
+  response: 7E90562380300F4
+- expected_values:
+    JETTA_MQB_TCM_BRAKE_P: -171.51
+  response: 7E90562380301BD

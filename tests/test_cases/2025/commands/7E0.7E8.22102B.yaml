@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22102B
+test_cases:
+- expected_values:
+    JETTA_ACCEL_PEDAL_SENS_2_V: 368.6
+  response: 7E80562102B0733
+- expected_values:
+    JETTA_ACCEL_PEDAL_SENS_2_V: 614
+  response: 7E80562102B0BFE
+- expected_values:
+    JETTA_ACCEL_PEDAL_SENS_2_V: 721.4
+  response: 7E80562102B0E17
+- expected_values:
+    JETTA_ACCEL_PEDAL_SENS_2_V: 907
+  response: 7E80562102B11B7

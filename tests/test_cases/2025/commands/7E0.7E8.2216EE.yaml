@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2216EE
+test_cases:
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 0
+  response: 7E8056216EE0000
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 6.99451
+  response: 7E8056216EE023D
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 9.97297
+  response: 7E8056216EE0331
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 27.00148
+  response: 7E8056216EE08A4
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 37.88996
+  response: 7E8056216EE0C20
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 38.1341
+  response: 7E8056216EE0C34
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 40.40457
+  response: 7E8056216EE0CEE
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 80.00349
+  response: 7E8056216EE199A
+- expected_values:
+    JETTA_BOOST_P_ACTUATOR_CMD: 100
+  response: 7E8056216EE2ADB

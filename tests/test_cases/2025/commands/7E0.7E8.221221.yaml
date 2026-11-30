@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221221
+test_cases:
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -6.8
+  response: 7E805621221FFDE
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -6.4
+  response: 7E805621221FFE0
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -6.2
+  response: 7E805621221FFE1
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -6
+  response: 7E805621221FFE2
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -5.4
+  response: 7E805621221FFE5
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -5.2
+  response: 7E805621221FFE6
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -5
+  response: 7E805621221FFE7
+- expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -4.8
+  response: 7E805621221FFE8

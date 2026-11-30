@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221340
+test_cases:
+- expected_values:
+    JETTA_TQ_INCREASE_REQ_ESP: -105408.8
+  response: 7E807621340FFEFEA78
+- expected_values:
+    JETTA_TQ_INCREASE_REQ_ESP: -105337.1
+  response: 7E807621340FFEFED45
+- expected_values:
+    JETTA_TQ_INCREASE_REQ_ESP: -55219.4
+  response: 7E807621340FFF792FE
+- expected_values:
+    JETTA_TQ_INCREASE_REQ_ESP: -13107.2
+  response: 7E807621340FFFE0000

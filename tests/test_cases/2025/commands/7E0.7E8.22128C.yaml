@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22128C
+test_cases:
+- expected_values:
+    JETTA_AVG_INJ_TIME: 0.4412
+  response: 7E80762128C0000044F
+- expected_values:
+    JETTA_AVG_INJ_TIME: 0.926
+  response: 7E80762128C0000090B
+- expected_values:
+    JETTA_AVG_INJ_TIME: 2.1484
+  response: 7E80762128C000014FB
+- expected_values:
+    JETTA_AVG_INJ_TIME: 3.8148
+  response: 7E80762128C00002541

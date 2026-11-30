@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221059
+test_cases:
+- expected_values:
+    JETTA_ACCEL_PEDAL_TQ_LIM: 0
+  response: '7E8056210590000'
+- expected_values:
+    JETTA_ACCEL_PEDAL_TQ_LIM: 151.7
+  response: 7E80562105905ED
+- expected_values:
+    JETTA_ACCEL_PEDAL_TQ_LIM: 155.5
+  response: '7E8056210590613'
