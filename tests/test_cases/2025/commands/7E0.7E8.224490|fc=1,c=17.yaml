@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.224490|fc=1,c=17
+test_cases:
+- expected_values:
+    JETTA_COOLANT_T_AT_ENGINE_OUTLET_CALCULATED: 49.1
+  response: 7E8056244900C96
+- expected_values:
+    JETTA_COOLANT_T_AT_ENGINE_OUTLET_CALCULATED: 82.1
+  response: 7E8056244900DE0
+- expected_values:
+    JETTA_COOLANT_T_AT_ENGINE_OUTLET_CALCULATED: 85.9
+  response: 7E8056244900E06

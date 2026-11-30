@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221633
+test_cases:
+- expected_values:
+    JETTA_LONGITUDINAL_ACCEL: 0.001
+  response: '7E8056216330001'
+- expected_values:
+    JETTA_LONGITUDINAL_ACCEL: 0.251
+  response: 7E80562163300FB
+- expected_values:
+    JETTA_LONGITUDINAL_ACCEL: -0.251
+  response: 7E805621633FF05

@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.223887
+test_cases:
+- expected_values:
+    JETTA_MQB_TCM_ODO_2: 342799155.2
+  response: 7E907623887000053CC
+- expected_values:
+    JETTA_MQB_TCM_ODO_2: 364609536
+  response: 7E907623887000053D9

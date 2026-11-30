@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22101C|fc=1,c=17
+test_cases:
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 0.02
+  response: 7E80562101C0002
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 22.57
+  response: 7E80562101C08D1
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 25.8
+  response: 7E80562101C0A14
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 29.02
+  response: 7E80562101C0B56
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 32.24
+  response: 7E80562101C0C98
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 35.46
+  response: 7E80562101C0DDA
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 41.91
+  response: 7E80562101C105F
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 45.13
+  response: 7E80562101C11A1
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 48.35
+  response: 7E80562101C12E3
+- expected_values:
+    JETTA_GENERATOR_LOAD_SIG: 51.57
+  response: 7E80562101C1425

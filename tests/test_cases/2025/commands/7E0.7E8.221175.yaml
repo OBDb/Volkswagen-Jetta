@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221175
+test_cases:
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR: 0
+  response: '7E8056211750000'
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR: 545.07348
+  response: 7E80562117505FD
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR: 6526.3038
+  response: 7E80562117547B3

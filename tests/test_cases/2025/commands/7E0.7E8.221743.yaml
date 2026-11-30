@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221743
+test_cases:
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR_SINCE: 1425.08448
+  response: 7E8056217430FA8
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR_SINCE: 2816.39076
+  response: 7E8056217431EF1
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR_SINCE: 7010.57652
+  response: 7E8056217434D05
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR_SINCE: 14696.36148
+  response: 7E805621743A175

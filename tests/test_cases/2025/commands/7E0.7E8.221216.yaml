@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221216
+test_cases:
+- expected_values:
+    JETTA_REL_LOAD: 12.75153
+  response: '7E8056212160220'
+- expected_values:
+    JETTA_REL_LOAD: 17.83807
+  response: 7E80562121602F9
+- expected_values:
+    JETTA_REL_LOAD: 30.00359
+  response: '7E8056212160500'
+- expected_values:
+    JETTA_REL_LOAD: 106.5362
+  response: 7E80562121611C1

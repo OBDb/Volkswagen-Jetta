@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22136E
+test_cases:
+- expected_values:
+    JETTA_CAM_ADJ_INT_BANK_1_ACT: 7.36
+  response: 7E80562136E0398
+- expected_values:
+    JETTA_CAM_ADJ_INT_BANK_1_ACT: -16.4
+  response: 7E80562136EF7FE
+- expected_values:
+    JETTA_CAM_ADJ_INT_BANK_1_ACT: -14.336
+  response: 7E80562136EF900
+- expected_values:
+    JETTA_CAM_ADJ_INT_BANK_1_ACT: -1.024
+  response: 7E80562136EFF80

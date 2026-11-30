@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211D1
+test_cases:
+- expected_values:
+    JETTA_BRAKE_BOOSTER_RAW_P: 31
+  response: 7E8056211D1001F
+- expected_values:
+    JETTA_BRAKE_BOOSTER_RAW_P: 221
+  response: 7E8056211D100DD

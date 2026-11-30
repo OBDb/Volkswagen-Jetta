@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22121C
+test_cases:
+- expected_values:
+    JETTA_AIR_FILLING: 12.75027
+  response: 7E80562121C0220
+- expected_values:
+    JETTA_AIR_FILLING: 47.90727
+  response: 7E80562121C07FC
+- expected_values:
+    JETTA_AIR_FILLING: 100
+  response: 7E80562121C120C

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22177D
+test_cases:
+- expected_values:
+    JETTA_OIL_P_ACT_7E0: 99.4
+  response: 7E80562177D03E2
+- expected_values:
+    JETTA_OIL_P_ACT_7E0: 229.8
+  response: 7E80562177D08FA
+- expected_values:
+    JETTA_OIL_P_ACT_7E0: 307.6
+  response: 7E80562177D0C04
+- expected_values:
+    JETTA_OIL_P_ACT_7E0: 377.8
+  response: 7E80562177D0EC2

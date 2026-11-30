@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    JETTA_CRANK_ROT_ANG: 13.1
+  response: 7E8056210EB0083
+- expected_values:
+    JETTA_CRANK_ROT_ANG: 47.4
+  response: 7E8056210EB01DA
+- expected_values:
+    JETTA_CRANK_ROT_ANG: 51.7
+  response: 7E8056210EB0205
