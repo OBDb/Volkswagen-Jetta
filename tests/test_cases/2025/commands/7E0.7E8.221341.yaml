@@ -4,8 +4,8 @@ test_cases:
     JETTA_PQ35_CAMS_END: 0
   response: '7E8056213410000'
 - expected_values:
-    JETTA_PQ35_CAMS_END: -207.8
-  response: 7E805621341FBF1
+    JETTA_PQ35_CAMS_END: -154.2
+  response: 7E805621341FCFD
 - expected_values:
     JETTA_PQ35_CAMS_END: -100.6
   response: 7E805621341FE09

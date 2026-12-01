@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     JETTA_MQB_TCM_DRIVE_CYCLES_COUNTER: 29442
   response: 7E90562388B0273
+- expected_values:
+    JETTA_MQB_TCM_DRIVE_CYCLES_COUNTER: 29698
+  response: 7E90562388B0274

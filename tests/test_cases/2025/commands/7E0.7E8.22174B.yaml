@@ -4,5 +4,5 @@ test_cases:
     JETTA_INT_CAM_ADPT_BIAS: 0.10986
   response: 7E80562174B0005
 - expected_values:
-    JETTA_INT_CAM_ADPT_BIAS: 0.90089
-  response: 7E80562174B0029
+    JETTA_INT_CAM_ADPT_BIAS: 1.07668
+  response: 7E80562174B0031

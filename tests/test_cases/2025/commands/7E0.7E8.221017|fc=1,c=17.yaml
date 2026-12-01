@@ -1,6 +1,15 @@
 command_id: 7E0.7E8.221017|fc=1,c=17
 test_cases:
 - expected_values:
+    JETTA_A_C_REFRIGERANT_PRES: 3590
+  response: '7E8056210170703'
+- expected_values:
+    JETTA_A_C_REFRIGERANT_PRES: 3800
+  response: 7E805621017076C
+- expected_values:
+    JETTA_A_C_REFRIGERANT_PRES: 3992
+  response: 7E80562101707CC
+- expected_values:
     JETTA_A_C_REFRIGERANT_PRES: 4186
   response: 7E805621017082D
 - expected_values:

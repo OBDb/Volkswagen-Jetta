@@ -7,5 +7,5 @@ test_cases:
     JETTA_CRANKSHAFT_VSS: 767.5
   response: 7E8056216F305FF
 - expected_values:
-    JETTA_CRANKSHAFT_VSS: 2211.5
-  response: 7E8056216F31147
+    JETTA_CRANKSHAFT_VSS: 2362.5
+  response: 7E8056216F31275

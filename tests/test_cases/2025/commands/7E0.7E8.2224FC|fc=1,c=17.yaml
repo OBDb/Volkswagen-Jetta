@@ -1,32 +1,11 @@
 command_id: 7E0.7E8.2224FC|fc=1,c=17
 test_cases:
 - expected_values:
+    JETTA_FUEL_TANK_FILL_LEVEL: 24.7
+  response: 7E8056224FC00F7
+- expected_values:
+    JETTA_FUEL_TANK_FILL_LEVEL: 25.4
+  response: 7E8056224FC00FE
+- expected_values:
     JETTA_FUEL_TANK_FILL_LEVEL: 25.6
   response: 7E8056224FC0100
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 25.7
-  response: 7E8056224FC0101
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 25.8
-  response: 7E8056224FC0102
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 25.9
-  response: 7E8056224FC0103
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 26
-  response: 7E8056224FC0104
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 26.1
-  response: 7E8056224FC0105
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 26.2
-  response: 7E8056224FC0106
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 26.3
-  response: 7E8056224FC0107
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 26.6
-  response: 7E8056224FC010A
-- expected_values:
-    JETTA_FUEL_TANK_FILL_LEVEL: 26.7
-  response: 7E8056224FC010B

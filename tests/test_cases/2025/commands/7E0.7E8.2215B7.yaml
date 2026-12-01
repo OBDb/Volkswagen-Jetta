@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2215B7
 test_cases:
 - expected_values:
-    JETTA_ENG_OIL_SUMP_T: 74.6
-  response: 7E8056215B70B9A
+    JETTA_ENG_OIL_SUMP_T: 72.08
+  response: 7E8056215B70B8C
 - expected_values:
-    JETTA_ENG_OIL_SUMP_T: 93.32
-  response: 7E8056215B70C02
+    JETTA_ENG_OIL_SUMP_T: 139.04
+  response: 7E8056215B70D00
 - expected_values:
     JETTA_ENG_OIL_SUMP_T: 184.76
   response: 7E8056215B70DFE

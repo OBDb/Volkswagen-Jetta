@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.2215C0
 test_cases:
 - expected_values:
-    JETTA_IAT_RAW: 12.9
-  response: 7E8056215C00B2C
+    JETTA_IAT_RAW: 7.3
+  response: 7E8056215C00AF4
 - expected_values:
-    JETTA_IAT_RAW: 24.1
-  response: 7E8056215C00B9C
+    JETTA_IAT_RAW: 8.3
+  response: 7E8056215C00AFE
+- expected_values:
+    JETTA_IAT_RAW: 8.6
+  response: 7E8056215C00B01

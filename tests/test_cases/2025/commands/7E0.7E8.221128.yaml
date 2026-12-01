@@ -4,5 +4,8 @@ test_cases:
     JETTA_CAM_ADPT_EXH_BANK_1: 0
   response: '7E8056211280000'
 - expected_values:
+    JETTA_CAM_ADPT_EXH_BANK_1: 0.26
+  response: 7E805621128000D
+- expected_values:
     JETTA_CAM_ADPT_EXH_BANK_1: 0.32
   response: '7E8056211280010'
