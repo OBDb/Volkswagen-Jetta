@@ -4,6 +4,9 @@ test_cases:
     JETTA_AC_COMPRESSOR_LOAD: 0
   response: 7B00462260400
 - expected_values:
+    JETTA_AC_COMPRESSOR_LOAD: 6.9
+  response: 7B00462260445
+- expected_values:
     JETTA_AC_COMPRESSOR_LOAD: 8.4
   response: 7B00462260454
 - expected_values:
