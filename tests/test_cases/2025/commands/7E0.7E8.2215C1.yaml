@@ -1,8 +1,11 @@
 command_id: 7E0.7E8.2215C1
 test_cases:
 - expected_values:
-    JETTA_IAT_BEFORE_THROTTLE: -39.75
-  response: 7E8056215C10B23
+    JETTA_IAT_BEFORE_THROTTLE: -40.5
+  response: 7E8056215C10AF3
+- expected_values:
+    JETTA_IAT_BEFORE_THROTTLE: -40.5
+  response: 7E8056215C10AFE
 - expected_values:
     JETTA_IAT_BEFORE_THROTTLE: -39.75
-  response: 7E8056215C10BB6
+  response: 7E8056215C10B00

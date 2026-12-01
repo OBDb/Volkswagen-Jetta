@@ -4,8 +4,8 @@ test_cases:
     JETTA_AVG_INJ_TIME: 0.4412
   response: 7E80762128C0000044F
 - expected_values:
-    JETTA_AVG_INJ_TIME: 0.926
-  response: 7E80762128C0000090B
+    JETTA_AVG_INJ_TIME: 1.7408
+  response: 7E80762128C00001100
 - expected_values:
     JETTA_AVG_INJ_TIME: 2.1484
   response: 7E80762128C000014FB

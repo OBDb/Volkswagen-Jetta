@@ -7,6 +7,9 @@ test_cases:
     JETTA_ENGINE_RPM_AT_IDLE_REQUIRED: 770
   response: '7E8056211610604'
 - expected_values:
+    JETTA_ENGINE_RPM_AT_IDLE_REQUIRED: 790
+  response: 7E805621161062C
+- expected_values:
     JETTA_ENGINE_RPM_AT_IDLE_REQUIRED: 863.5
   response: 7E80562116106BF
 - expected_values:
@@ -15,3 +18,6 @@ test_cases:
 - expected_values:
     JETTA_ENGINE_RPM_AT_IDLE_REQUIRED: 875
   response: 7E80562116106D6
+- expected_values:
+    JETTA_ENGINE_RPM_AT_IDLE_REQUIRED: 1000
+  response: 7E80562116107D0

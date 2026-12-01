@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2214A1
 test_cases:
 - expected_values:
-    JETTA_RATED_DRIVE_TQ: 1
-  response: 7E8076214A10000000A
+    JETTA_RATED_DRIVE_TQ: 0
+  response: 7E8076214A100000000
 - expected_values:
     JETTA_RATED_DRIVE_TQ: 563
   response: 7E8076214A1000015FE

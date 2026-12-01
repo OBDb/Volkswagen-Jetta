@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.2215CD
 test_cases:
 - expected_values:
-    JETTA_ECT_RADIATOR_OUTLET_V_1: 8.6
-  response: 7E8056215CD0B01
+    JETTA_ECT_RADIATOR_OUTLET_V_1: 5.2
+  response: 7E8056215CD0ADF
 - expected_values:
-    JETTA_ECT_RADIATOR_OUTLET_V_1: 24.7
-  response: 7E8056215CD0BA2
+    JETTA_ECT_RADIATOR_OUTLET_V_1: 8.3
+  response: 7E8056215CD0AFE
+- expected_values:
+    JETTA_ECT_RADIATOR_OUTLET_V_1: 8.5
+  response: 7E8056215CD0B00
 - expected_values:
     JETTA_ECT_RADIATOR_OUTLET_V_1: 36.5
   response: 7E8056215CD0C18

@@ -4,11 +4,11 @@ test_cases:
     JETTA_CAMSHAFT_VSS: 198
   response: '7E8056211240318'
 - expected_values:
-    JETTA_CAMSHAFT_VSS: 254.75
-  response: 7E80562112403FB
-- expected_values:
     JETTA_CAMSHAFT_VSS: 452
   response: '7E8056211240710'
 - expected_values:
-    JETTA_CAMSHAFT_VSS: 1119.25
-  response: 7E805621124117D
+    JETTA_CAMSHAFT_VSS: 511.5
+  response: 7E80562112407FE
+- expected_values:
+    JETTA_CAMSHAFT_VSS: 1156.75
+  response: '7E8056211241213'

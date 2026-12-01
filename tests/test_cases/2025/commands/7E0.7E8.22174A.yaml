@@ -4,5 +4,5 @@ test_cases:
     JETTA_EXH_CAM_ADPT_BIAS: 0.83497
   response: 7E80562174A0026
 - expected_values:
-    JETTA_EXH_CAM_ADPT_BIAS: 1.53811
-  response: 7E80562174A0046
+    JETTA_EXH_CAM_ADPT_BIAS: 1.69192
+  response: 7E80562174A004D

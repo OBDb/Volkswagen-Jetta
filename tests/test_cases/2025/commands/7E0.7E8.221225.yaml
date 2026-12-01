@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     JETTA_TQ_LOSS_ADPT_IDLE: -3.2
   response: 7E805621225FFE0
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_IDLE: -3
+  response: 7E805621225FFE2
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_IDLE: -2.9
+  response: 7E805621225FFE3
+- expected_values:
+    JETTA_TQ_LOSS_ADPT_IDLE: -2.3
+  response: 7E805621225FFE9
