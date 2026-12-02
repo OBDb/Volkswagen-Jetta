@@ -1,8 +1,8 @@
-command_id: 7E0.7E8.22202F
+command_id: 7E0.7E8.22202F|f=2021-;-2018
 test_cases:
 - expected_values:
-    JETTA_EOT_7E0: 30
-  response: 7E80562202F0BD7
+    JETTA_EOT_7E0: 2
+  response: 7E80562202F0ABF
 - expected_values:
     JETTA_EOT_7E0: 34
   response: 7E80562202F0BFF
