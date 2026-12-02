@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.2211BD|f=2015-
 test_cases:
 - expected_values:
-    JETTA_OIL_LEVEL_WARN: 1.1808
+    JETTA_EOT_ECM: 22.1
   response: 7E8056211BD0B88
 - expected_values:
-    JETTA_OIL_LEVEL_WARN: 1.228
+    JETTA_EOT_ECM: 33.9
   response: 7E8056211BD0BFE
 - expected_values:
-    JETTA_OIL_LEVEL_WARN: 1.4348
+    JETTA_EOT_ECM: 85.6
   response: 7E8056211BD0E03
