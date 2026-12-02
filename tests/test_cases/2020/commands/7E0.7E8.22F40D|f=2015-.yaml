@@ -4,8 +4,8 @@ test_cases:
     JETTA_VSS: 0
   response: 7E80462F40D00
 - expected_values:
-    JETTA_VSS: 174
-  response: 7E80462F40DAE
+    JETTA_VSS: 183
+  response: 7E80462F40DB7
 - expected_values:
     JETTA_VSS: null
   response: 7E80462F40DFF
