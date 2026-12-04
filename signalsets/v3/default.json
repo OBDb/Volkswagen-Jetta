@@ -818,7 +818,7 @@
   "signals": [
     {"id": "JETTA_BOOST_P_TGT", "path": "Engine", "fmt": { "len": 8, "max": 2550, "mul": 10, "unit": "unknown" }, "name": "Boost pressure, target"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "111A"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "111A"}, "freq": 1, "filter": { "to": 2011 },
   "signals": [
     {"id": "JETTA_PQ35_FUEL_FLOW", "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "liters" }, "name": "Fuel flow rate", "suggestedMetric": "fuelRate"}
   ]},
