@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211BD|f=2015-
 test_cases:
 - expected_values:
-    JETTA_EOT_ECM: 7.8
-  response: 7E8056211BD0AF9
+    JETTA_EOT_ECM: 2.7
+  response: 7E8056211BD0AC6
 - expected_values:
     JETTA_EOT_ECM: 16.1
   response: 7E8056211BD0B4C
