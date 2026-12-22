@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22204C
+test_cases:
+- expected_values:
+    JETTA_FUEL_RATE: 0.91
+  response: 7E80562204C005B
+- expected_values:
+    JETTA_FUEL_RATE: 0.92
+  response: 7E80562204C005C
+- expected_values:
+    JETTA_FUEL_RATE: 0.94
+  response: 7E80562204C005E
+- expected_values:
+    JETTA_FUEL_RATE: 0.96
+  response: 7E80562204C0060

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2239A2
+test_cases:
+- expected_values:
+    JETTA_CHG_P_ACTUATOR_ACT: 1.63574
+  response: 7E8056239A20086
+- expected_values:
+    JETTA_CHG_P_ACTUATOR_ACT: 1.83105
+  response: 7E8056239A20096
+- expected_values:
+    JETTA_CHG_P_ACTUATOR_ACT: 2.17285
+  response: 7E8056239A200B2
+- expected_values:
+    JETTA_CHG_P_ACTUATOR_ACT: 2.40478
+  response: 7E8056239A200C5
+- expected_values:
+    JETTA_CHG_P_ACTUATOR_ACT: 2.55126
+  response: 7E8056239A200D1

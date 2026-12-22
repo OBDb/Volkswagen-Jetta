@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222028
+test_cases:
+- expected_values:
+    JETTA_ACTIVATION_FUEL_PMP: 42.36
+  response: 7E805622028108C
+- expected_values:
+    JETTA_ACTIVATION_FUEL_PMP: 42.38
+  response: 7E805622028108E
+- expected_values:
+    JETTA_ACTIVATION_FUEL_PMP: 42.41
+  response: '7E8056220281091'

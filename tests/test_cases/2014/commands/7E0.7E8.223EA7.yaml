@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.223EA7
+test_cases:
+- expected_values:
+    JETTA_CHG_P_CTRL_VLV_POS_ACT: 1.46
+  response: 7E805623EA70092
+- expected_values:
+    JETTA_CHG_P_CTRL_VLV_POS_ACT: 1.5
+  response: 7E805623EA70096
+- expected_values:
+    JETTA_CHG_P_CTRL_VLV_POS_ACT: 1.78
+  response: 7E805623EA700B2
+- expected_values:
+    JETTA_CHG_P_CTRL_VLV_POS_ACT: 1.97
+  response: 7E805623EA700C5
+- expected_values:
+    JETTA_CHG_P_CTRL_VLV_POS_ACT: 2.09
+  response: 7E805623EA700D1

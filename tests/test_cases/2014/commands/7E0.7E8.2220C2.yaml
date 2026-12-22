@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2220C2
+test_cases:
+- expected_values:
+    JETTA_WEAR_INDEX_0_NEW_ENG: 0.05188
+  response: 7E8056220C20022
+- expected_values:
+    JETTA_WEAR_INDEX_0_NEW_ENG: 0.05341
+  response: 7E8056220C20023
+- expected_values:
+    JETTA_WEAR_INDEX_0_NEW_ENG: 0.05646
+  response: 7E8056220C20025

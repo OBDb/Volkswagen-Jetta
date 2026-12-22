@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2213F9
+test_cases:
+- expected_values:
+    JETTA_NL_PRE_3: 0.26001
+  response: 7E8056213F90D50
+- expected_values:
+    JETTA_NL_PRE_3: 0.26215
+  response: 7E8056213F90D6C
+- expected_values:
+    JETTA_NL_PRE_3: 0.26344
+  response: 7E8056213F90D7D
+- expected_values:
+    JETTA_NL_PRE_3: 0.29984
+  response: 7E8056213F90F5A
+- expected_values:
+    JETTA_NL_PRE_3: 0.30937
+  response: 7E8056213F90FD7
+- expected_values:
+    JETTA_NL_PRE_3: 0.3492
+  response: 7E8056213F911E1

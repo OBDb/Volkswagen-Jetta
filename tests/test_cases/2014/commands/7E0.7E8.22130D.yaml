@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22130D
+test_cases:
+- expected_values:
+    JETTA_FUEL_MASS_REQ_I_CTL: -8.30805
+  response: 7E80562130DFE78
+- expected_values:
+    JETTA_FUEL_MASS_REQ_I_CTL: -8.28685
+  response: 7E80562130DFE79
+- expected_values:
+    JETTA_FUEL_MASS_REQ_I_CTL: -7.90536
+  response: 7E80562130DFE8B
+- expected_values:
+    JETTA_FUEL_MASS_REQ_I_CTL: -7.65103
+  response: 7E80562130DFE97
+- expected_values:
+    JETTA_FUEL_MASS_REQ_I_CTL: -6.78208
+  response: 7E80562130DFEC0
+- expected_values:
+    JETTA_FUEL_MASS_REQ_I_CTL: -6.29462
+  response: 7E80562130DFED7

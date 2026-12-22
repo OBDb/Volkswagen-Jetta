@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222027
+test_cases:
+- expected_values:
+    JETTA_FUEL_HIGH_P_ACT: 73.1
+  response: 7E80562202702DB
+- expected_values:
+    JETTA_FUEL_HIGH_P_ACT: 73.4
+  response: 7E80562202702DE
+- expected_values:
+    JETTA_FUEL_HIGH_P_ACT: 74
+  response: 7E80562202702E4
+- expected_values:
+    JETTA_FUEL_HIGH_P_ACT: 76.4
+  response: 7E80562202702FC
+- expected_values:
+    JETTA_FUEL_HIGH_P_ACT: 83.9
+  response: '7E8056220270347'

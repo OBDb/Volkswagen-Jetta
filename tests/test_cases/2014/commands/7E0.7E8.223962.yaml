@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.223962
+test_cases:
+- expected_values:
+    JETTA_KNOCK_SENS_CYL_3: 0.43
+  response: 7E80562396201AE
+- expected_values:
+    JETTA_KNOCK_SENS_CYL_3: 0.445
+  response: 7E80562396201BD
+- expected_values:
+    JETTA_KNOCK_SENS_CYL_3: 0.469
+  response: 7E80562396201D5
+- expected_values:
+    JETTA_KNOCK_SENS_CYL_3: 0.471
+  response: 7E80562396201D7
+- expected_values:
+    JETTA_KNOCK_SENS_CYL_3: 0.48
+  response: 7E80562396201E0

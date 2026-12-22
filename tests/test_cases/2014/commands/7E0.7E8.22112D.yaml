@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22112D
+test_cases:
+- expected_values:
+    JETTA_SEG_AD_MMV_ER_1: 0.16165
+  response: 7E80562112D02A6

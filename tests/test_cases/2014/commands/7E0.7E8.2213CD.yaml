@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2213CD
+test_cases:
+- expected_values:
+    JETTA_MAF_RATE: 5.90625
+  response: 7E8056213CD00BD
+- expected_values:
+    JETTA_MAF_RATE: 5.96875
+  response: 7E8056213CD00BF
+- expected_values:
+    JETTA_MAF_RATE: 6.71875
+  response: 7E8056213CD00D7
+- expected_values:
+    JETTA_MAF_RATE: 6.8125
+  response: 7E8056213CD00DA
+- expected_values:
+    JETTA_MAF_RATE: 6.84375
+  response: 7E8056213CD00DB
+- expected_values:
+    JETTA_MAF_RATE: 8.03125
+  response: 7E8056213CD0101

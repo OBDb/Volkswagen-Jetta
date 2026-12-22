@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22437C
+test_cases:
+- expected_values:
+    JETTA_ENG_TQ_7E0: 3.6
+  response: 7E80562437C0024
+- expected_values:
+    JETTA_ENG_TQ_7E0: 4.1
+  response: 7E80562437C0029
+- expected_values:
+    JETTA_ENG_TQ_7E0: 4.4
+  response: 7E80562437C002C
+- expected_values:
+    JETTA_ENG_TQ_7E0: 5.8
+  response: 7E80562437C003A
+- expected_values:
+    JETTA_ENG_TQ_7E0: 6.3
+  response: 7E80562437C003F

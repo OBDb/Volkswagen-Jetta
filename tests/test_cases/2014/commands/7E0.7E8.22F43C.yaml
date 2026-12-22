@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    JETTA_EXH_GAS_T: 308.4
+  response: 7E80562F43C0D9C
+- expected_values:
+    JETTA_EXH_GAS_T: 312.6
+  response: 7E80562F43C0DC6
+- expected_values:
+    JETTA_EXH_GAS_T: 321.3
+  response: 7E80562F43C0E1D
+- expected_values:
+    JETTA_EXH_GAS_T: 321.4
+  response: 7E80562F43C0E1E
+- expected_values:
+    JETTA_EXH_GAS_T: 325.7
+  response: 7E80562F43C0E49

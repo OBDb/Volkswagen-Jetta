@@ -1,0 +1,11 @@
+command_id: 746.7B0.222612|fc=1
+test_cases:
+- expected_values:
+    JETTA_T_AFTER_EVAPORATOR: 18.66667
+  response: 7B00462261238
+- expected_values:
+    JETTA_T_AFTER_EVAPORATOR: 20
+  response: 7B0046226123C
+- expected_values:
+    JETTA_T_AFTER_EVAPORATOR: 21
+  response: 7B0046226123F
