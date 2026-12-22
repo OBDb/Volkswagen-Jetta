@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221298|fc=1
+test_cases:
+- expected_values:
+    JETTA_CAT_T_BANK_1: 312.85
+  response: 7E80562129824A0

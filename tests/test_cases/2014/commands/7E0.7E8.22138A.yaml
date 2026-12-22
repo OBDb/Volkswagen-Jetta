@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22138A
+test_cases:
+- expected_values:
+    JETTA_IGA_IGC_0: 2.97425
+  response: 7E80462138A67
+- expected_values:
+    JETTA_IGA_IGC_0: 3.72375
+  response: 7E80462138A69
+- expected_values:
+    JETTA_IGA_IGC_0: 4.0985
+  response: 7E80462138A6A
+- expected_values:
+    JETTA_IGA_IGC_0: 4.47325
+  response: 7E80462138A6B
+- expected_values:
+    JETTA_IGA_IGC_0: 5.22275
+  response: 7E80462138A6D

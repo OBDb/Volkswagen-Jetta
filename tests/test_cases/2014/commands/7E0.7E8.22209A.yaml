@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22209A
+test_cases:
+- expected_values:
+    JETTA_FUEL_METERING_VLV: 5.42
+  response: 7E80562209A021E
+- expected_values:
+    JETTA_FUEL_METERING_VLV: 9.71
+  response: 7E80562209A03CB
+- expected_values:
+    JETTA_FUEL_METERING_VLV: 9.96
+  response: 7E80562209A03E4
+- expected_values:
+    JETTA_FUEL_METERING_VLV: 10.4
+  response: 7E80562209A0410
+- expected_values:
+    JETTA_FUEL_METERING_VLV: 11.27
+  response: 7E80562209A0467

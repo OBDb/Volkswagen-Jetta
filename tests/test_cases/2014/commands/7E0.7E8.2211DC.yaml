@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    JETTA_MAP_RAW: 5.39062
+  response: 7E8056211DC0045
+- expected_values:
+    JETTA_MAP_RAW: 8.82812
+  response: 7E8056211DC0071
+- expected_values:
+    JETTA_MAP_RAW: 12.42188
+  response: 7E8056211DC009F
+- expected_values:
+    JETTA_MAP_RAW: 17.03125
+  response: 7E8056211DC00DA
+- expected_values:
+    JETTA_MAP_RAW: 21.64062
+  response: 7E8056211DC0115
+- expected_values:
+    JETTA_MAP_RAW: 24.45312
+  response: 7E8056211DC0139

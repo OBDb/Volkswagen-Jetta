@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22209B
+test_cases:
+- expected_values:
+    JETTA_TQ_REQ_SUM_AUXILIARY: 7.9
+  response: 7E80562209B004F
+- expected_values:
+    JETTA_TQ_REQ_SUM_AUXILIARY: 8
+  response: 7E80562209B0050
+- expected_values:
+    JETTA_TQ_REQ_SUM_AUXILIARY: 8.1
+  response: 7E80562209B0051
+- expected_values:
+    JETTA_TQ_REQ_SUM_AUXILIARY: 8.3
+  response: 7E80562209B0053
+- expected_values:
+    JETTA_TQ_REQ_SUM_AUXILIARY: 8.4
+  response: 7E80562209B0054

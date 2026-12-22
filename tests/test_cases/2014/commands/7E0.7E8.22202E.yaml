@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22202E
+test_cases:
+- expected_values:
+    JETTA_ECT_DIFF_ENG: 30
+  response: 7E80562202E012C
+- expected_values:
+    JETTA_ECT_DIFF_ENG: 33
+  response: 7E80562202E014A
+- expected_values:
+    JETTA_ECT_DIFF_ENG: 37.5
+  response: 7E80562202E0177
+- expected_values:
+    JETTA_ECT_DIFF_ENG: 39.7
+  response: 7E80562202E018D
+- expected_values:
+    JETTA_ECT_DIFF_ENG: 40.5
+  response: 7E80562202E0195
