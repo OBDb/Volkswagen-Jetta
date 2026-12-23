@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2240D5|f=2021-;-2018
+test_cases:
+- expected_values:
+    JETTA_EOT_SENS_2: 10
+  response: 7E8056240D50064
+- expected_values:
+    JETTA_EOT_SENS_2: 48
+  response: 7E8056240D501E0
+- expected_values:
+    JETTA_EOT_SENS_2: 53
+  response: 7E8056240D50212

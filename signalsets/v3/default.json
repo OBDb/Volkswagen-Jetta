@@ -2968,7 +2968,7 @@
   "signals": [
     {"id": "JETTA_OIL_LEVEL_STATIC_7E0", "path": "Engine", "fmt": { "len": 16, "max": 3968, "min": -127, "div": 16, "add": -127, "unit": "millimeters" }, "name": "Oil level, static measurement"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "40D5"}, "freq": 5, "filter": { "to": 2018, "from": 2021 }, "dbgfilter": { "years": [2022, 2023, 2024], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "40D5"}, "freq": 5, "filter": { "to": 2018, "from": 2021 }, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018, 2022, 2023, 2024], "from": 2026 },
   "signals": [
     {"id": "JETTA_EOT_SENS_2", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature sensor 2", "suggestedMetric": "engineOilTemperature"}
   ]},
