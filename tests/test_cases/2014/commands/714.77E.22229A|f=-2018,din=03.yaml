@@ -7,8 +7,8 @@ test_cases:
     JETTA_FLI: 21.625
   response: '77E 05 62 22 9A 00 AD AA AA '
 - expected_values:
-    JETTA_FLI: 9.625
-  response: 77E0562229A004D
+    JETTA_FLI: 8.875
+  response: 77E0562229A0047
 - expected_values:
     JETTA_FLI: 22.875
   response: 77E0562229A00B7
