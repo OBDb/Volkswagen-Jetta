@@ -16,8 +16,8 @@ test_cases:
     JETTA_DTE: 466
   response: '77E 05 62 22 94 01 D2 AA AA '
 - expected_values:
-    JETTA_DTE: 105
-  response: '77E056222940069'
+    JETTA_DTE: 95
+  response: 77E05622294005F
 - expected_values:
     JETTA_DTE: 692
   response: 77E0562229402B4
