@@ -1,8 +1,8 @@
 command_id: 7E1.7E9.222104|f=2015-
 test_cases:
 - expected_values:
-    JETTA_ATF_T: 6
-  response: 7E9046221042E
+    JETTA_ATF_T: 5
+  response: 7E9046221042D
 - expected_values:
     JETTA_ATF_T: 99
   response: 7E9046221048B
