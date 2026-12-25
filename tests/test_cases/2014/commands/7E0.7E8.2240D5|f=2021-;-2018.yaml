@@ -4,11 +4,8 @@ test_cases:
     JETTA_EOT_SENS_2: 10
   response: 7E8056240D50064
 - expected_values:
-    JETTA_EOT_SENS_2: 26
-  response: 7E8056240D50104
+    JETTA_EOT_SENS_2: 51
+  response: 7E8056240D501FE
 - expected_values:
-    JETTA_EOT_SENS_2: 50
-  response: 7E8056240D501F4
-- expected_values:
-    JETTA_EOT_SENS_2: 53
-  response: 7E8056240D50212
+    JETTA_EOT_SENS_2: 77
+  response: 7E8056240D50302
