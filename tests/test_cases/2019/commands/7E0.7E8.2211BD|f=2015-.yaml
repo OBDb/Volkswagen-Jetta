@@ -10,5 +10,5 @@ test_cases:
     JETTA_EOT_ECM: 59.6
   response: 7E8056211BD0CFF
 - expected_values:
-    JETTA_EOT_ECM: 85.9
-  response: 7E8056211BD0E06
+    JETTA_EOT_ECM: 85.4
+  response: 7E8056211BD0E01
