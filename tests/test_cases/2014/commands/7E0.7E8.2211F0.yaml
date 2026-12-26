@@ -10,5 +10,5 @@ test_cases:
     JETTA_BOOST_P_ACT: 28.10156
   response: 7E8056211F00E0D
 - expected_values:
-    JETTA_BOOST_P_ACT: 51.57031
-  response: 7E8056211F019C9
+    JETTA_BOOST_P_ACT: 52.11719
+  response: 7E8056211F01A0F
