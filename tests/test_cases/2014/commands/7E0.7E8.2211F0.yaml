@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.2211F0
 test_cases:
 - expected_values:
-    JETTA_BOOST_P_ACT: 25.04688
-  response: 7E8056211F00C86
+    JETTA_BOOST_P_ACT: 22.80469
+  response: 7E8056211F00B67
 - expected_values:
     JETTA_BOOST_P_ACT: 27.85156
   response: 7E8056211F00DED
 - expected_values:
-    JETTA_BOOST_P_ACT: 40.08594
-  response: 7E8056211F0140B
+    JETTA_BOOST_P_ACT: 34.02344
+  response: 7E8056211F01103
 - expected_values:
     JETTA_BOOST_P_ACT: 52.11719
   response: 7E8056211F01A0F
