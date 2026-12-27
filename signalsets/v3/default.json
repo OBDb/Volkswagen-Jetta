@@ -235,11 +235,11 @@
   "signals": [
     {"id": "JETTA_AAT", "path": "Climate", "fmt": { "len": 8, "max": 77.5, "min": -50, "div": 2, "add": -50, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
-{ "hdr": "714", "rax": "77E", "din": "03", "cmd": {"22": "202F"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2009, "years": [2012, 2017] },
+{ "hdr": "714", "rax": "77E", "din": "03", "cmd": {"22": "202F"}, "freq": 1, "filter": { "to": 2018 }, "dbgfilter": { "to": 2009, "years": [2012], "from": 2017 },
   "signals": [
     {"id": "JETTA_EOT", "path": "Engine", "fmt": { "len": 8, "max": 197, "min": -58, "add": -58, "unit": "celsius" }, "name": "Engine oil temperature"}
   ]},
-{ "hdr": "714", "rax": "77E", "din": "03", "cmd": {"22": "2203"}, "freq": 1, "filter": { "to": 2018 },
+{ "hdr": "714", "rax": "77E", "din": "03", "dbg": true, "cmd": {"22": "2203"}, "freq": 1, "filter": { "to": 2018 },
   "signals": [
     {"id": "JETTA_ODO_DASH", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, dashboard"}
   ]},
@@ -386,15 +386,15 @@
   "signals": [
     {"id": "JETTA_ENG_CTRL_MODULE_T", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine control module temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "028D"}, "freq": 5, "filter": { "from": 2022 }, "dbgfilter": { "years": [2023], "from": 2027 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "028D"}, "freq": 5, "filter": { "from": 2022 }, "dbgfilter": { "to": 2023, "from": 2027 },
   "signals": [
     {"id": "JETTA_ENG_CTRL_MODULE_T_K", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine control module temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0802"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0802"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_WATER_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Gasoline particulate filter water load"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0804"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0804"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_OIL_ASH_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Gasoline particulate filter oil ash load calculated"}
   ]},
@@ -430,11 +430,11 @@
   "signals": [
     {"id": "JETTA_GPF_BLOCKAGE_RAT_CALC_REL", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "scalar" }, "name": "Gasoline particulate filter blockage ratio calculated relative"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0829"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0829"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_SOOT_LOAD_CALC", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Gasoline particulate filter soot load calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "082B"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "082B"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_LOADING_STAGE", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gasoline particulate filter loading stage"}
   ]},
@@ -534,7 +534,7 @@
   "signals": [
     {"id": "JETTA_MQB_INT_MAN_P", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Intake manifold pressure calculated"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1040"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1040"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_PF_DIFF_P_FILTERED", "path": "Engine", "fmt": { "len": 16, "max": 11383.75, "min": -5000, "div": 4, "add": -5000, "unit": "unknown" }, "name": "Particulate filter differential pressure, filtered"}
   ]},
@@ -730,7 +730,7 @@
   "signals": [
     {"id": "JETTA_VLV_TIM_DIFF_ACT_SET", "path": "Engine", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "degrees" }, "name": "Valve timing, the difference between the, actual and the set angle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10F1"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "10F1"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_PQ35_DPF_DIFF_P_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter differential pressure offset"}
   ]},
@@ -1102,7 +1102,7 @@
   "signals": [
     {"id": "JETTA_MAF_CMD", "path": "Engine", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "unknown" }, "name": "Mass air flow, commanded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11B2"}, "freq": 5, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11B2"}, "freq": 5, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_PQ35_DPF_IN_T", "path": "Engine", "fmt": { "len": 16, "max": 6280.4, "min": -273.1, "div": 10, "add": -273.1, "unit": "celsius" }, "name": "Diesel particulate filter inlet temperature"}
   ]},
@@ -1206,7 +1206,7 @@
   "signals": [
     {"id": "JETTA_CMD_CRANK_TQ", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Commanded crankshaft torque"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11E6"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "11E6"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_MQB_DPF_EXH_VOL", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "mul": 1000, "div": 10000, "sign": true, "unit": "scalar" }, "name": "Diesel particulate filter exhaust gas flow volume"}
   ]},
@@ -1690,7 +1690,7 @@
   "signals": [
     {"id": "JETTA_GEAR_V2", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear", "suggestedMetric": "gear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "14CC"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "14CC"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_PQ35_POST_INJ_1_DURATION", "path": "Engine", "fmt": { "len": 16, "max": 13.1068, "min": -13.1072, "mul": 0.4, "div": 1000, "sign": true, "unit": "milliseconds" }, "name": "Post-injection 1 duration"}
   ]},
@@ -2406,7 +2406,7 @@
   "signals": [
     {"id": "JETTA_DPF_FUEL_CONS_SINCE", "path": "Fuel", "fmt": { "len": 8, "max": 31.875, "div": 8, "unit": "unknown" }, "name": "Diesel particulate filter, fuel consumption since last regeneration"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2089"}, "freq": 30, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2089"}, "freq": 30, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_DPF_TIME_SINCE_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 127.9964, "mul": 19531, "div": 10000000, "unit": "hours" }, "name": "Diesel particulate filter time since last regeneration"}
   ]},
@@ -2414,7 +2414,7 @@
   "signals": [
     {"id": "JETTA_OIL_ASH_RESIDUE", "path": "Engine", "fmt": { "len": 32, "max": 1310, "mul": 0.0000003052, "unit": "unknown" }, "name": "Oil ash residue"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "208B"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "208B"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_SOOT_MASS_CALC", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Gasoline particulate filter soot mass calculated"}
   ]},
@@ -2422,7 +2422,7 @@
   "signals": [
     {"id": "JETTA_DPF_SOOT_MEAS", "path": "Engine", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "unknown" }, "name": "Diesel particulate filter soot measured"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "208D"}, "freq": 30, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "208D"}, "freq": 30, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_DIST_SINCE_REGEN", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Gasoline particulate filter distance since last regeneration"}
   ]},
@@ -2471,7 +2471,7 @@
   "signals": [
     {"id": "JETTA_WEAR_INDEX_0_NEW_ENG", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Wear index %, 0=new engine"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "20D8"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "20D8"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_FUEL_CONS_SINCE_DPF", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel consumption since last DPF regeneration"}
   ]},
@@ -2491,7 +2491,7 @@
   "signals": [
     {"id": "JETTA_TQ_LOSS_ADPT", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "newtonMeters" }, "name": "Torque loss adaptation"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2139"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2139"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_WATER_MASS", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "unknown" }, "name": "Gasoline particulate filter water mass"}
   ]},
@@ -2499,19 +2499,19 @@
   "signals": [
     {"id": "JETTA_FUEL_INJ_TIME_DEV_CYL_2", "path": "Fuel", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "unknown" }, "name": "Fuel injector time deviation, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "24B2"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "24B2"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_HIGH_LEVEL", "path": "Engine", "fmt": { "len": 16, "max": 13107, "div": 5, "unit": "unknown" }, "name": "Gasoline particulate filter high level moisture build-up"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "24B3"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "24B3"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_HIGH_LEVEL_SOOT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Gasoline particulate filter high level of soot build-up"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "24B4"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "24B4"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_MAX_SOOT_BUILD", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Gasoline particulate filter maximum soot build-up reached"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "24B5"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "24B5"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_MAX_ASH_BUILD_UP", "path": "Engine", "fmt": { "len": 8, "max": 510, "mul": 2, "unit": "unknown" }, "name": "Gasoline particulate filter maximum ash build-up reached"}
   ]},
@@ -2960,7 +2960,7 @@
   "signals": [
     {"id": "JETTA_DPF_ASH_LOAD_LIM", "path": "Engine", "fmt": { "len": 16, "max": 511.9921, "div": 128, "unit": "unknown" }, "name": "Diesel particulate filter ash load limit"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "406C"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "406C"}, "freq": 1, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_GPF_OIL_ASH_MASS", "path": "Engine", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "unknown" }, "name": "Gasoline particulate filter oil ash mass"}
   ]},
@@ -3237,7 +3237,7 @@
     {"id": "JETTA_EARLY_IGN_CNT_TOQUE_3", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Early ignition counter for toque reduction, cylinder 3"},
     {"id": "JETTA_EARLY_IGN_CNT_TOQUE_4", "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Early ignition counter for toque reduction, cylinder 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "4E4B"}, "freq": 3600, "filter": { "from": 2009, "to": 2015 },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "4E4B"}, "freq": 3600, "filter": { "from": 2009, "to": 2015 },
   "signals": [
     {"id": "JETTA_EARLY_IGN_CNT_CYL_SUPPRESS_GLOW_1", "path": "Engine", "fmt": {           "len": 16, "max": 65535, "unit": "scalar" }, "name": "Early ignition counter, cylinder suppress glow ignition, cylinder 1"},
     {"id": "JETTA_EARLY_IGN_CNT_CYL_SUPPRESS_GLOW_2", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Early ignition counter, cylinder suppress glow ignition, cylinder 2"},
