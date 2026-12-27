@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22206E
+test_cases:
+- expected_values:
+    JETTA_CRANK_SPD_RPM: 730
+  response: 7E80562206E02DA
+- expected_values:
+    JETTA_CRANK_SPD_RPM: 740
+  response: 7E80562206E02E4
+- expected_values:
+    JETTA_CRANK_SPD_RPM: 746
+  response: 7E80562206E02EA
+- expected_values:
+    JETTA_CRANK_SPD_RPM: 756
+  response: 7E80562206E02F4
+- expected_values:
+    JETTA_CRANK_SPD_RPM: 761
+  response: 7E80562206E02F9

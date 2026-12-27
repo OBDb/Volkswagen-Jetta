@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2240E4
+test_cases:
+- expected_values:
+    JETTA_T_SENS_ENG_T_V: 1.821
+  response: 7E8056240E4071D
+- expected_values:
+    JETTA_T_SENS_ENG_T_V: 1.895
+  response: 7E8056240E40767
+- expected_values:
+    JETTA_T_SENS_ENG_T_V: 2.017
+  response: 7E8056240E407E1
+- expected_values:
+    JETTA_T_SENS_ENG_T_V: 2.168
+  response: 7E8056240E40878
+- expected_values:
+    JETTA_T_SENS_ENG_T_V: 2.241
+  response: 7E8056240E408C1

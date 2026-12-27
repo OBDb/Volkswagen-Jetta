@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     EQ_RAT: 1.69598
   response: '7E8 04 41 44 D9 16 AA AA AA '
+- expected_values:
+    EQ_RAT: 0.79999
+  response: '7E80441446666'
+- expected_values:
+    EQ_RAT: 0.99957
+  response: 7E80441447FF2
+- expected_values:
+    EQ_RAT: 1
+  response: '7E80441448000'
+- expected_values:
+    EQ_RAT: 1.69861
+  response: 7E8044144D96C

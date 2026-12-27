@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222949
+test_cases:
+- expected_values:
+    JETTA_AVG_IGN_TIM_ANG: 17.62
+  response: 7E80562294906E2
+- expected_values:
+    JETTA_AVG_IGN_TIM_ANG: 18
+  response: '7E8056229490708'
+- expected_values:
+    JETTA_AVG_IGN_TIM_ANG: 19.12
+  response: '7E8056229490778'

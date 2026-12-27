@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.223997
+test_cases:
+- expected_values:
+    JETTA_MIXTURE_ADPT_FACTOR_IDLE: -8.29
+  response: 7E805623997FCC3
+- expected_values:
+    JETTA_MIXTURE_ADPT_FACTOR_IDLE: -8.24
+  response: 7E805623997FCC8
+- expected_values:
+    JETTA_MIXTURE_ADPT_FACTOR_IDLE: -7.96
+  response: 7E805623997FCE4
+- expected_values:
+    JETTA_MIXTURE_ADPT_FACTOR_IDLE: -6.15
+  response: 7E805623997FD99
+- expected_values:
+    JETTA_MIXTURE_ADPT_FACTOR_IDLE: -2.75
+  response: 7E805623997FEED

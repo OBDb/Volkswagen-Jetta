@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222029
+test_cases:
+- expected_values:
+    JETTA_PQ35_CHARGE_AIR_P_SPECIFIED: 65.2
+  response: 7E805622029032F
+- expected_values:
+    JETTA_PQ35_CHARGE_AIR_P_SPECIFIED: 65.28
+  response: '7E8056220290330'

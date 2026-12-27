@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.223E70
+test_cases:
+- expected_values:
+    JETTA_INT_MANIFOLD_P_RAW: 0.267
+  response: 7E805623E70010B
+- expected_values:
+    JETTA_INT_MANIFOLD_P_RAW: 0.27
+  response: 7E805623E70010E
+- expected_values:
+    JETTA_INT_MANIFOLD_P_RAW: 0.273
+  response: 7E805623E700111
+- expected_values:
+    JETTA_INT_MANIFOLD_P_RAW: 0.277
+  response: 7E805623E700115
+- expected_values:
+    JETTA_INT_MANIFOLD_P_RAW: 0.281
+  response: 7E805623E700119

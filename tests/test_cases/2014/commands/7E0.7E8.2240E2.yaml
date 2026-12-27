@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2240E2
+test_cases:
+- expected_values:
+    JETTA_T_SENS_ENG_T_TGT: -48
+  response: 7E8056240E2FE20

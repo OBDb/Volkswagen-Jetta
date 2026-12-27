@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22209C
+test_cases:
+- expected_values:
+    JETTA_ENG_DRAG_TQ: 25.4
+  response: 7E80562209C00FE
+- expected_values:
+    JETTA_ENG_DRAG_TQ: 25.6
+  response: 7E80562209C0100
+- expected_values:
+    JETTA_ENG_DRAG_TQ: 25.7
+  response: 7E80562209C0101

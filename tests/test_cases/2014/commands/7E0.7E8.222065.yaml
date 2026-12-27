@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222065
+test_cases:
+- expected_values:
+    JETTA_CHG_AIR_P_ACTUATOR: 3.652
+  response: 7E8056220650E44
+- expected_values:
+    JETTA_CHG_AIR_P_ACTUATOR: 3.662
+  response: 7E8056220650E4E
+- expected_values:
+    JETTA_CHG_AIR_P_ACTUATOR: 3.667
+  response: 7E8056220650E53
+- expected_values:
+    JETTA_CHG_AIR_P_ACTUATOR: 3.672
+  response: 7E8056220650E58

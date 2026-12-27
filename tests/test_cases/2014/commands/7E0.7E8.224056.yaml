@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.224056
+test_cases:
+- expected_values:
+    JETTA_IDLE_SPD_SPEC_RPM: 737
+  response: 7E80562405602E1
+- expected_values:
+    JETTA_IDLE_SPD_SPEC_RPM: 741
+  response: 7E80562405602E5
+- expected_values:
+    JETTA_IDLE_SPD_SPEC_RPM: 747
+  response: 7E80562405602EB
+- expected_values:
+    JETTA_IDLE_SPD_SPEC_RPM: 756
+  response: 7E80562405602F4
+- expected_values:
+    JETTA_IDLE_SPD_SPEC_RPM: 759
+  response: 7E80562405602F7

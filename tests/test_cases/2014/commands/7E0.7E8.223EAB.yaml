@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.223EAB
+test_cases:
+- expected_values:
+    JETTA_CHG_P_CTRL_VLV_V_POS: 3.71587
+  response: 7E805623EAB5F20

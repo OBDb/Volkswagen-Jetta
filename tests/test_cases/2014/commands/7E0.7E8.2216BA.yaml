@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2216BA
+test_cases:
+- expected_values:
+    JETTA_VLV_LIFT_SYSTEM_VLV: 23
+  response: 7E8056216BA174A
+- expected_values:
+    JETTA_VLV_LIFT_SYSTEM_VLV: 23
+  response: 7E8056216BA174B
+- expected_values:
+    JETTA_VLV_LIFT_SYSTEM_VLV: 23
+  response: 7E8056216BA175C
+- expected_values:
+    JETTA_VLV_LIFT_SYSTEM_VLV: 23
+  response: 7E8056216BA1777
+- expected_values:
+    JETTA_VLV_LIFT_SYSTEM_VLV: 23
+  response: 7E8056216BA17A4
+- expected_values:
+    JETTA_VLV_LIFT_SYSTEM_VLV: 23
+  response: 7E8056216BA17A6

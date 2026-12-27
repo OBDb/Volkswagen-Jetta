@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2213A1
+test_cases:
+- expected_values:
+    JETTA_TI_MES4_PLS_1_1: 0.736
+  response: 7E8056213A100B8
+- expected_values:
+    JETTA_TI_MES4_PLS_1_1: 0.74
+  response: 7E8056213A100B9
+- expected_values:
+    JETTA_TI_MES4_PLS_1_1: 0.744
+  response: 7E8056213A100BA
+- expected_values:
+    JETTA_TI_MES4_PLS_1_1: 0.748
+  response: 7E8056213A100BB
+- expected_values:
+    JETTA_TI_MES4_PLS_1_1: 0.76
+  response: 7E8056213A100BE

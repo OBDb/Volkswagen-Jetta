@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.224380
+test_cases:
+- expected_values:
+    JETTA_ENG_TRQ_REQ_2: 6548.9
+  response: 7E805624380FFD1
+- expected_values:
+    JETTA_ENG_TRQ_REQ_2: 6549.4
+  response: 7E805624380FFD6
+- expected_values:
+    JETTA_ENG_TRQ_REQ_2: 6551.2
+  response: 7E805624380FFE8
+- expected_values:
+    JETTA_ENG_TRQ_REQ_2: 6551.7
+  response: 7E805624380FFED

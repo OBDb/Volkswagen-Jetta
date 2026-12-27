@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211CF
+test_cases:
+- expected_values:
+    JETTA_BRAKE_BOOSTER_P: 224.80181
+  response: 7E8056211CF167B
+- expected_values:
+    JETTA_BRAKE_BOOSTER_P: 247.34058
+  response: 7E8056211CF18BC
+- expected_values:
+    JETTA_BRAKE_BOOSTER_P: 264.95755
+  response: 7E8056211CF1A7F
+- expected_values:
+    JETTA_BRAKE_BOOSTER_P: 283.512
+  response: 7E8056211CF1C5A
+- expected_values:
+    JETTA_BRAKE_BOOSTER_P: 299.83991
+  response: 7E8056211CF1DFC
+- expected_values:
+    JETTA_BRAKE_BOOSTER_P: 308.12106
+  response: 7E8056211CF1ED0

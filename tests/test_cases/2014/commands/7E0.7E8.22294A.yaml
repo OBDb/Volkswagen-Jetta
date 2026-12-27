@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22294A
+test_cases:
+- expected_values:
+    JETTA_DYNAMIC_AVG_IGN_ANG: 3.37
+  response: 7E80562294A0151
+- expected_values:
+    JETTA_DYNAMIC_AVG_IGN_ANG: 4.12
+  response: 7E80562294A019C
+- expected_values:
+    JETTA_DYNAMIC_AVG_IGN_ANG: 4.87
+  response: 7E80562294A01E7
+- expected_values:
+    JETTA_DYNAMIC_AVG_IGN_ANG: 5.25
+  response: 7E80562294A020D
+- expected_values:
+    JETTA_DYNAMIC_AVG_IGN_ANG: 5.62
+  response: 7E80562294A0232
