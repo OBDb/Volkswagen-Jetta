@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22F40C
 test_cases:
 - expected_values:
-    JETTA_RPM: 832.5
-  response: 7E80562F40C0D02
+    JETTA_RPM: 0
+  response: 7E80562F40C0000
 - expected_values:
-    JETTA_RPM: 1918.5
-  response: 7E80562F40C1DFA
+    JETTA_RPM: 1535
+  response: 7E80562F40C17FC
 - expected_values:
     JETTA_RPM: 5166
   response: 7E80562F40C50B8
