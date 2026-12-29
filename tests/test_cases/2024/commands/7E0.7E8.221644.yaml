@@ -19,5 +19,11 @@ test_cases:
     JETTA_LATERAL_ACCEL: -0.06
   response: 7E805621644FFFA
 - expected_values:
+    JETTA_LATERAL_ACCEL: -0.04
+  response: 7E805621644FFFC
+- expected_values:
+    JETTA_LATERAL_ACCEL: -0.03
+  response: 7E805621644FFFD
+- expected_values:
     JETTA_LATERAL_ACCEL: -0.01
   response: 7E805621644FFFF
