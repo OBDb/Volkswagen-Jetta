@@ -13,6 +13,9 @@ test_cases:
     JETTA_FUEL_PMP_CMD_DUTY: 39.305
   response: 7E8056211A4649F
 - expected_values:
+    JETTA_FUEL_PMP_CMD_DUTY: 41.50988
+  response: 7E8056211A46A44
+- expected_values:
     JETTA_FUEL_PMP_CMD_DUTY: 42.91216
   response: 7E8056211A46DDB
 - expected_values:

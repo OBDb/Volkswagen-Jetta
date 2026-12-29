@@ -7,5 +7,8 @@ test_cases:
     JETTA_TQ_LOSS_ADPT_AC_COMP_7E0: -6
   response: 7E805621223FFC4
 - expected_values:
+    JETTA_TQ_LOSS_ADPT_AC_COMP_7E0: -4.7
+  response: 7E805621223FFD1
+- expected_values:
     JETTA_TQ_LOSS_ADPT_AC_COMP_7E0: -4
   response: 7E805621223FFD8

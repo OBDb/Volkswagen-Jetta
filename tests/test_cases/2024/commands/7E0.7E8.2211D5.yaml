@@ -7,6 +7,9 @@ test_cases:
     JETTA_HIGH_FUEL_P: 0.002
   response: 7E8056211D50004
 - expected_values:
+    JETTA_HIGH_FUEL_P: 0.004
+  response: 7E8056211D50008
+- expected_values:
     JETTA_HIGH_FUEL_P: 0.026
   response: 7E8056211D50034
 - expected_values:

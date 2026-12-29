@@ -10,6 +10,9 @@ test_cases:
     JETTA_OPEN_CAM_SHFT_ANG: -21
   response: 7E8056210EAFF2E
 - expected_values:
+    JETTA_OPEN_CAM_SHFT_ANG: -16.3
+  response: 7E8056210EAFF5D
+- expected_values:
     JETTA_OPEN_CAM_SHFT_ANG: -15.6
   response: 7E8056210EAFF64
 - expected_values:

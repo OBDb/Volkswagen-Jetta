@@ -10,6 +10,9 @@ test_cases:
     JETTA_MAF_THROUGH_THROTTLE: 17.4
   response: 7E8056211AC00AE
 - expected_values:
+    JETTA_MAF_THROUGH_THROTTLE: 17.9
+  response: 7E8056211AC00B3
+- expected_values:
     JETTA_MAF_THROUGH_THROTTLE: 45.9
   response: 7E8056211AC01CB
 - expected_values:

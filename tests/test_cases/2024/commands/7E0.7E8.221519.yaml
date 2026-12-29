@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     JETTA_FUEL_CONS_ACT_DRIVE: 0.48
   response: '7E8056215190030'
+- expected_values:
+    JETTA_FUEL_CONS_ACT_DRIVE: 3.05
+  response: '7E8056215190131'

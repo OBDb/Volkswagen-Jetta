@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     JETTA_INTEGRATED_MASS_AIR: 5142.46428
   response: 7E805621175387F
+- expected_values:
+    JETTA_INTEGRATED_MASS_AIR: 23301.6246
+  response: 7E805621175FFFF

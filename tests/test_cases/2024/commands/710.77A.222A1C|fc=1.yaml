@@ -1,6 +1,9 @@
 command_id: 710.77A.222A1C|fc=1
 test_cases:
 - expected_values:
+    JETTA_GEN_CURRENT: 30.2
+  response: 77A05622A1C00D4
+- expected_values:
     JETTA_GEN_CURRENT: 33.5
   response: 77A05622A1C00F5
 - expected_values:
