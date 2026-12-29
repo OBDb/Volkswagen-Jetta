@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2211F0
 test_cases:
 - expected_values:
+    JETTA_BOOST_P_ACT: 95.01562
+  response: 7E8056211F02F82
+- expected_values:
     JETTA_BOOST_P_ACT: 100.49219
   response: 7E8056211F0323F
 - expected_values:
