@@ -13,6 +13,9 @@ test_cases:
     JETTA_FUEL_HIGH_P_SPEC: 1156.4
   response: 7E80562293B2D2C
 - expected_values:
+    JETTA_FUEL_HIGH_P_SPEC: 1367.7
+  response: 7E80562293B356D
+- expected_values:
     JETTA_FUEL_HIGH_P_SPEC: 1471.3
   response: 7E80562293B3979
 - expected_values:

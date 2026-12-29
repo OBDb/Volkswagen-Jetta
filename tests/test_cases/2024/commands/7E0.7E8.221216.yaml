@@ -13,6 +13,9 @@ test_cases:
     JETTA_REL_LOAD: 17.72087
   response: 7E80562121602F4
 - expected_values:
+    JETTA_REL_LOAD: 20.39307
+  response: '7E8056212160366'
+- expected_values:
     JETTA_REL_LOAD: 20.43995
   response: '7E8056212160368'
 - expected_values:

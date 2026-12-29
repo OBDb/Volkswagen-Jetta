@@ -7,5 +7,8 @@ test_cases:
     JETTA_PQ35_ACCEL_PED_1: -12
   response: 7E805621221FFC4
 - expected_values:
+    JETTA_PQ35_ACCEL_PED_1: -9.4
+  response: 7E805621221FFD1
+- expected_values:
     JETTA_PQ35_ACCEL_PED_1: -8
   response: 7E805621221FFD8

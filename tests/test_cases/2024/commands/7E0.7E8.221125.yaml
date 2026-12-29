@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     JETTA_CAM_ADPT_INT_BANK_1: 0.8
   response: '7E8056211250028'
+- expected_values:
+    JETTA_CAM_ADPT_INT_BANK_1: 0.82
+  response: '7E8056211250029'

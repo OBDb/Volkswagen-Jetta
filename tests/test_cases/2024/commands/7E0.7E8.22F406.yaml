@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     JETTA_SHORT_TERM_FUEL_TRIM_1: 1.5625
   response: 7E80462F40682
+- expected_values:
+    JETTA_SHORT_TERM_FUEL_TRIM_1: 2.34375
+  response: 7E80462F40683

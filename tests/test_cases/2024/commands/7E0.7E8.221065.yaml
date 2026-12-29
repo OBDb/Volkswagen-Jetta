@@ -10,6 +10,9 @@ test_cases:
     JETTA_CYL_HEAD_T: 172.16
   response: 7E8056210650DB8
 - expected_values:
+    JETTA_CYL_HEAD_T: 180.26
+  response: 7E8056210650DE5
+- expected_values:
     JETTA_CYL_HEAD_T: 192.86
   response: 7E8056210650E2B
 - expected_values:

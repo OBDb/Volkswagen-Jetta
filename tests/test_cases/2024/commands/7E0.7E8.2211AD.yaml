@@ -22,5 +22,8 @@ test_cases:
     JETTA_MAF_CMD: 20.9
   response: 7E8056211AD00D1
 - expected_values:
+    JETTA_MAF_CMD: 22.7
+  response: 7E8056211AD00E3
+- expected_values:
     JETTA_MAF_CMD: 83.9
   response: 7E8056211AD0347

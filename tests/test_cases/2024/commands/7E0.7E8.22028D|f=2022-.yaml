@@ -4,8 +4,8 @@ test_cases:
     JETTA_ENG_CTRL_MODULE_T_K: 29
   response: 7E80562028D0122
 - expected_values:
-    JETTA_ENG_CTRL_MODULE_T_K: 297.3
-  response: 7E80562028D0B9D
+    JETTA_ENG_CTRL_MODULE_T_K: 286.2
+  response: 7E80562028D0B2E
 - expected_values:
     JETTA_ENG_CTRL_MODULE_T_K: 307.1
   response: 7E80562028D0BFF

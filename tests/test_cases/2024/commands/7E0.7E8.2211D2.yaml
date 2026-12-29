@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     JETTA_HIGH_P_CTRL_ADPT: -0.0385
   response: 7E8056211D2FFB3
+- expected_values:
+    JETTA_HIGH_P_CTRL_ADPT: -0.0175
+  response: 7E8056211D2FFDD
