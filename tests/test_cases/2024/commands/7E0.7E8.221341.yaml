@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     JETTA_PQ35_CAMS_END: -42.8
   response: 7E805621341FF2A
+- expected_values:
+    JETTA_PQ35_CAMS_END: -8.4
+  response: 7E805621341FFD6

@@ -7,6 +7,9 @@ test_cases:
     JETTA_RATED_DRIVE_TQ: 8
   response: 7E8076214A100000050
 - expected_values:
+    JETTA_RATED_DRIVE_TQ: 50
+  response: 7E8076214A1000001F4
+- expected_values:
     JETTA_RATED_DRIVE_TQ: 295
   response: 7E8076214A100000B86
 - expected_values:

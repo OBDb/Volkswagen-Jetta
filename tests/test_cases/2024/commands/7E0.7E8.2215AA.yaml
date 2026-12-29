@@ -16,6 +16,9 @@ test_cases:
     JETTA_PQ35_SELECTED_GEAR: 4
   response: 7E8056215AA040D
 - expected_values:
+    JETTA_PQ35_SELECTED_GEAR: 4
+  response: 7E8056215AA046C
+- expected_values:
     JETTA_PQ35_SELECTED_GEAR: 5
   response: 7E8056215AA05A6
 - expected_values:

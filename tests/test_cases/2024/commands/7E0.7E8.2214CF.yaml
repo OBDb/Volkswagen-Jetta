@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2214CF
 test_cases:
 - expected_values:
+    JETTA_PQ35_MAIN_INJ_DURATION: 9.856
+  response: 7E8056214CF6040
+- expected_values:
     JETTA_PQ35_MAIN_INJ_DURATION: 10.2344
   response: 7E8056214CF63F2
 - expected_values:

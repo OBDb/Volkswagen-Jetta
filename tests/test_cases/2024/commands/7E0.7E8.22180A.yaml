@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     JETTA_FUEL_RATE_DIFF_INJ: 3.56636
   response: 7E80562180A0391
+- expected_values:
+    JETTA_FUEL_RATE_DIFF_INJ: 5.78508
+  response: 7E80562180A05C9

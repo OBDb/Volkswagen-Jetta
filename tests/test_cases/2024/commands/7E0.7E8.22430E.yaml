@@ -7,6 +7,9 @@ test_cases:
     JETTA_NUM_INJECTIONS: 3986
   response: 7E80562430E0F92
 - expected_values:
+    JETTA_NUM_INJECTIONS: 8257
+  response: 7E80562430E2041
+- expected_values:
     JETTA_NUM_INJECTIONS: 11068
   response: 7E80562430E2B3C
 - expected_values:

@@ -7,8 +7,23 @@ test_cases:
     JETTA_BATTERY_V: 14160
   response: 7E80562105A02C4
 - expected_values:
+    JETTA_BATTERY_V: 14660
+  response: 7E80562105A02DD
+- expected_values:
+    JETTA_BATTERY_V: 14680
+  response: 7E80562105A02DE
+- expected_values:
+    JETTA_BATTERY_V: 14700
+  response: 7E80562105A02DF
+- expected_values:
+    JETTA_BATTERY_V: 14720
+  response: 7E80562105A02E0
+- expected_values:
     JETTA_BATTERY_V: 14740
   response: 7E80562105A02E1
+- expected_values:
+    JETTA_BATTERY_V: 14760
+  response: 7E80562105A02E2
 - expected_values:
     JETTA_BATTERY_V: 14780
   response: 7E80562105A02E3

@@ -4,6 +4,9 @@ test_cases:
     JETTA_REQ_TQ_AMOUNT: 3
   response: 7E8056210BE001E
 - expected_values:
+    JETTA_REQ_TQ_AMOUNT: 3.6
+  response: 7E8056210BE0024
+- expected_values:
     JETTA_REQ_TQ_AMOUNT: 6
   response: 7E8056210BE003C
 - expected_values:

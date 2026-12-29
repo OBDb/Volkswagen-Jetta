@@ -13,6 +13,9 @@ test_cases:
     JETTA_ACCEL_PEDAL_POS_1: 18.82353
   response: 7E80462F44930
 - expected_values:
+    JETTA_ACCEL_PEDAL_POS_1: 25.88235
+  response: 7E80462F44942
+- expected_values:
     JETTA_ACCEL_PEDAL_POS_1: 34.11765
   response: 7E80462F44957
 - expected_values:

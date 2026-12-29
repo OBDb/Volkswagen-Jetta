@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221713
 test_cases:
 - expected_values:
+    JETTA_TOT_MASS_GASOLINE: 0
+  response: '7E8056217130000'
+- expected_values:
     JETTA_TOT_MASS_GASOLINE: 1.30131
   response: 7E805621713003D
 - expected_values:

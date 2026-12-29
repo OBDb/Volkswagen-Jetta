@@ -16,6 +16,9 @@ test_cases:
     JETTA_CRANK_ROT_ANG: 44.1
   response: 7E8056210EB01B9
 - expected_values:
+    JETTA_CRANK_ROT_ANG: 46
+  response: 7E8056210EB01CC
+- expected_values:
     JETTA_CRANK_ROT_ANG: 49.6
   response: 7E8056210EB01F0
 - expected_values:

@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.221717
 test_cases:
 - expected_values:
+    JETTA_EARLY_IGN_CNT_TOT_4: 35
+  response: '7E8056217170023'
+- expected_values:
     JETTA_EARLY_IGN_CNT_TOT_4: 74
   response: 7E805621717004A

@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     JETTA_VARIABLE_VLV_TIM_INT_1: 45.3033
   response: 7E80562127B39FD
+- expected_values:
+    JETTA_VARIABLE_VLV_TIM_INT_1: 46.35311
+  response: 7E80562127B3B55
