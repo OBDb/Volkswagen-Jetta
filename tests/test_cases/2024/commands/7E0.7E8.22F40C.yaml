@@ -4,8 +4,8 @@ test_cases:
     JETTA_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    JETTA_RPM: 1535
-  response: 7E80562F40C17FC
+    JETTA_RPM: 1535.5
+  response: 7E80562F40C17FE
 - expected_values:
     JETTA_RPM: 5166
   response: 7E80562F40C50B8
